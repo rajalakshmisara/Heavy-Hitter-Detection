@@ -3,3 +3,7 @@ venv/
 env/
 __pycache__/
 *.pyc
+**/networktraffic/
+**/Lib/site-packages/
+**/__pycache__/
+*.pyc

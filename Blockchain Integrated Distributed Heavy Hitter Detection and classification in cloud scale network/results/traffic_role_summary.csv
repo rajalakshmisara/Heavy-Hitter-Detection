@@ -1,0 +1,4 @@
+role,unique_ips,total_bytes
+Common,88,53973982250.0
+Destination Only,80,57802843.0
+Source Only,43,12305452740.0

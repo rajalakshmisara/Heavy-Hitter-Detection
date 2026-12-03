@@ -1,0 +1,6 @@
+Dataset information
+
+The dataset used in this project is the NDT Heavy Hitter Network Traffic Dataset, obtained from the PRISMA-UPM GitHub repository. It contains approximately 18.1 million network traffic records stored in CSV format with 10 original attributes, including source IP, destination IP, protocol, duration, packets, bytes, and flows. The dataset represents TCP, UDP, ICMP, and OSPF network communication protocols. It contains 534 unique source IP addresses and 606 unique destination IP addresses. Traffic aggregation and a 1% threshold were used to identify potential heavy hitter candidates. Feature engineering was performed to extract additional traffic characteristics for machine learning analysis. The complete dataset was divided into 70% training data, 15% validation data, and 15% testing data using a random splitting method. The training dataset was used to develop the models, the validation dataset was used for model selection and tuning, and the testing dataset was used for final performance evaluation.
+
+system configuration
+

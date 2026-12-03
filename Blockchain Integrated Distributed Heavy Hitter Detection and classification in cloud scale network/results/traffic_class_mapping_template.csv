@@ -1,0 +1,212 @@
+ip,total_candidate_records,total_bytes,total_packets,total_flows,maximum_traffic_share,roles,ip_type,traffic_class,evidence_source,verification_status
+10.0.80.1,1345,22518352227,30292072,18083199,100.0,"Destination, Source",Private,,,Pending
+10.0.81.1,1242,10221317189,16320256,9382415,98.62690059363808,"Destination, Source",Private,,,Pending
+11.0.3.1,1310,6764542380,5508585,5508585,44.14565203353634,"Destination, Source",Public,,,Pending
+11.0.2.1,3,5780608880,4738204,3,99.8800877030886,Source,Public,,,Pending
+10.0.9.1,4,5658389068,4322278,4,98.13712088434484,"Destination, Source",Private,,,Pending
+11.0.4.1,629,5531469512,4504454,184384,78.41273543524096,Source,Public,,,Pending
+11.0.1.1,686,2589740800,2341480,467535,52.78143087773493,"Destination, Source",Public,,,Pending
+10.0.2.1,4,2086515828,1544080,4,95.13833371358795,"Destination, Source",Private,,,Pending
+10.0.8.1,15,1043282004,721028,35,100.0,"Destination, Source",Private,,,Pending
+10.0.7.1,15,753762222,539851,15,98.62690059363808,"Destination, Source",Private,,,Pending
+11.0.5.1,13,472865861,618772,1380,100.0,"Destination, Source",Public,,,Pending
+163.237.219.7,4,363268855,257117,4,46.95959265736208,"Destination, Source",Public,,,Pending
+10.0.16.1,4,283429562,209077,4,98.5658342341542,"Destination, Source",Private,,,Pending
+10.0.17.1,3,269213053,190639,3,59.103102548435245,Source,Private,,,Pending
+10.0.1.1,4,198991726,144954,8,90.96089143248217,"Destination, Source",Private,,,Pending
+3.5.134.69,4,198990866,144950,4,90.95942341626979,"Destination, Source",Public,,,Pending
+52.219.170.117,3,170581459,115888,3,36.41080830861213,Source,Public,,,Pending
+109.202.202.202,3,170202312,113474,3,23.15468890629493,Source,Public,,,Pending
+208.80.154.71,4,118067098,86292,7,79.46212658617588,"Destination, Source",Public,,,Pending
+193.198.233.213,3,112357328,74956,3,34.4998333249323,Source,Public,,,Pending
+95.163.216.96,3,100843500,67229,3,38.13930372209093,Source,Public,,,Pending
+10.0.13.1,50,99905695,91515,259,100.0,"Destination, Source",Private,,,Pending
+18.154.22.3,7,86346240,62939,11,52.471526340579764,"Destination, Source",Public,,,Pending
+3.160.226.16,7,66487573,44982,7,47.54639297754838,"Destination, Source",Public,,,Pending
+10.0.4.1,20,64069755,46479,72,100.0,"Destination, Source",Private,,,Pending
+10.0.3.1,14,60980082,54087,43,54.282447392214486,"Destination, Source",Private,,,Pending
+10.0.14.1,4,60270915,47705,6,39.13391658421768,"Destination, Source",Private,,,Pending
+10.0.15.1,3,57796691,38591,5,40.32821000195821,Destination,Private,,,Pending
+3.5.84.158,3,54225884,36642,3,20.557302645085425,Source,Public,,,Pending
+23.227.60.200,7,44154910,41040,9,48.86559538859213,"Destination, Source",Public,,,Pending
+91.211.5.21,2,36628298,24441,2,30.871064589231196,Source,Public,,,Pending
+10.0.10.1,9,35748884,24239,25,47.54639297754838,"Destination, Source",Private,,,Pending
+147.185.188.185,3,34739238,23227,3,17.671888060353943,Source,Public,,,Pending
+10.0.11.1,12,34011412,23069,30,28.302820385947552,"Destination, Source",Private,,,Pending
+18.154.22.55,3,28425787,28275,4,54.282447392214486,"Destination, Source",Public,,,Pending
+108.157.109.11,3,18045383,18159,9,48.53896535891673,"Destination, Source",Public,,,Pending
+10.0.5.1,16,12988013,11755,42,98.26414996100928,"Destination, Source",Private,,,Pending
+10.0.12.1,17,12532629,9618,78,83.7298541826554,"Destination, Source",Private,,,Pending
+108.157.109.23,6,11472187,7797,10,30.626616862263578,"Destination, Source",Public,,,Pending
+10.0.6.1,21,11204554,8808,38,50.0,"Destination, Source",Private,,,Pending
+10.0.21.1,9,7563339,7241,15,96.77484370064727,"Destination, Source",Private,,,Pending
+34.104.35.123,16,7378523,5051,29,100.0,"Destination, Source",Public,,,Pending
+142.250.200.123,2,7223580,4981,2,19.950860747049585,Source,Public,,,Pending
+142.250.184.187,1,6988305,4818,1,20.004898524371058,Source,Public,,,Pending
+23.227.38.74,7,6142642,7139,9,18.51359059898684,"Destination, Source",Public,,,Pending
+142.250.178.187,2,5900630,6051,2,96.77484370064727,"Destination, Source",Public,,,Pending
+10.0.20.1,10,5007531,3520,21,54.6377183967112,"Destination, Source",Private,,,Pending
+74.125.97.138,3,4999661,4313,3,97.78511442206768,"Destination, Source",Public,,,Pending
+23.62.188.199,2,4927446,3937,7,49.908341644378076,Source,Public,,,Pending
+142.250.201.91,2,4740201,4994,2,50.446768140381884,"Destination, Source",Public,,,Pending
+216.58.209.91,2,4442996,4691,2,47.25920007424853,"Destination, Source",Public,,,Pending
+142.250.200.155,2,3244983,2242,2,7.486653009696058,Source,Public,,,Pending
+172.217.19.42,3,2624541,1809,3,7.585606339393293,Source,Public,,,Pending
+74.125.97.233,4,2600879,2056,4,19.888503879947354,Source,Public,,,Pending
+142.250.184.27,1,2412885,1669,1,3.165572972269912,Source,Public,,,Pending
+142.250.200.234,2,1825299,1259,2,7.305368128157505,Source,Public,,,Pending
+172.217.19.138,2,1603172,1107,2,4.7862473250604705,Source,Public,,,Pending
+142.250.201.10,2,1561986,1077,2,3.8940782226753594,Source,Public,,,Pending
+157.240.5.10,2,1526616,1297,3,22.0459687278625,"Destination, Source",Public,,,Pending
+173.194.139.201,2,1309242,1030,2,4.143525092428938,Source,Public,,,Pending
+151.101.1.16,3,1166477,940,10,7.5440067057837386,"Destination, Source",Public,,,Pending
+151.101.64.239,3,1114265,863,12,2.169803323603472,Source,Public,,,Pending
+142.251.37.202,3,888085,626,3,32.72232941589195,"Destination, Source",Public,,,Pending
+23.62.188.192,2,843103,711,2,4.984485901702271,Source,Public,,,Pending
+74.125.97.137,1,840555,663,1,1.6401325671140574,Source,Public,,,Pending
+173.194.139.166,2,732394,579,2,2.3428412808673076,Source,Public,,,Pending
+74.125.97.234,1,711370,560,1,2.7960000812815857,Source,Public,,,Pending
+172.64.147.34,2,704639,767,2,3.0515630995721845,"Destination, Source",Public,,,Pending
+162.219.225.118,2,703483,669,3,1.6764459346186085,"Destination, Source",Public,,,Pending
+52.223.198.6,2,660738,555,3,1.9226147560682527,"Destination, Source",Public,,,Pending
+52.33.175.236,2,637554,516,2,19.696969696969695,"Destination, Source",Public,,,Pending
+142.250.200.110,2,635440,765,2,1.3602965693917481,"Destination, Source",Public,,,Pending
+3.160.231.91,2,590079,426,7,1.6288658706625392,"Destination, Source",Public,,,Pending
+173.194.139.199,1,585479,460,1,1.5380631210645155,Source,Public,,,Pending
+74.125.97.231,1,560428,440,1,2.2324506338962684,Source,Public,,,Pending
+31.13.83.52,1,525200,444,1,4.667206908603701,Source,Public,,,Pending
+74.125.97.166,1,506296,398,1,1.4416942407462174,Source,Public,,,Pending
+52.84.151.49,5,490287,342,6,100.0,"Destination, Source",Public,,,Pending
+157.240.5.12,2,465165,418,3,5.410590943975442,"Destination, Source",Public,,,Pending
+142.250.200.78,3,373137,309,5,54.6377183967112,"Destination, Source",Public,,,Pending
+11.0.9.1,12,327932,7518,3795,100.0,"Destination, Source",Public,,,Pending
+3.160.231.74,2,308968,265,2,1.1484340914018454,"Destination, Source",Public,,,Pending
+157.240.5.63,1,254904,218,2,2.265212699601519,Source,Public,,,Pending
+108.157.125.14,1,239118,170,2,1.0419277008896504,Source,Public,,,Pending
+108.157.125.129,1,223184,156,1,1.2475039050174548,Source,Public,,,Pending
+74.125.168.39,1,219816,172,1,1.3504497444407666,Source,Public,,,Pending
+157.240.5.13,1,203693,167,1,1.2006793827128766,Source,Public,,,Pending
+108.157.109.64,1,193880,131,2,1.8448897609855297,Source,Public,,,Pending
+209.85.230.38,1,123966,97,2,1.0824173411001197,Source,Public,,,Pending
+23.200.66.149,1,123109,152,1,1.0132867491454156,Source,Public,,,Pending
+142.250.200.97,1,98757,82,1,1.7388084574578504,Source,Public,,,Pending
+142.250.184.10,1,86133,72,1,1.0512286791264598,Source,Public,,,Pending
+8.8.4.4,3,77800,320,3,14.589121912229286,"Destination, Source",Public,,,Pending
+23.10.68.239,1,74492,54,1,1.0758435627677712,Source,Public,,,Pending
+8.8.8.8,6,14111,42,9,61.5916955017301,"Destination, Source",Public,,,Pending
+142.250.200.100,2,10867,23,4,23.955465587044532,"Destination, Source",Public,,,Pending
+142.250.201.78,2,8376,20,2,20.682830282038594,"Destination, Source",Public,,,Pending
+172.217.17.10,3,7475,20,3,14.82510562174095,"Destination, Source",Public,,,Pending
+142.250.178.170,2,7198,18,2,37.56266872348631,"Destination, Source",Public,,,Pending
+142.250.201.74,2,7170,18,2,25.985985985985987,"Destination, Source",Public,,,Pending
+34.54.30.0,3,6238,23,5,37.22696068233826,"Destination, Source",Public,,,Pending
+142.250.184.164,2,5459,12,2,11.987854251012147,"Destination, Source",Public,,,Pending
+104.18.35.23,3,5137,21,3,63.2055063913471,"Destination, Source",Public,,,Pending
+216.58.215.164,2,4184,11,2,10.11336032388664,"Destination, Source",Public,,,Pending
+142.250.200.132,2,4138,10,2,9.927125506072874,"Destination, Source",Public,,,Pending
+192.33.4.12,4,3526,24,10,95.95330739299611,"Destination, Source",Public,,,Pending
+224.0.0.5,3,816,12,3,100.0,Destination,Public,,,Pending
+151.101.194.214,3,628,13,9,21.804511278195488,"Destination, Source",Public,,,Pending
+192.168.4.2,2,612,9,2,100.0,Source,Private,,,Pending
+52.26.34.225,2,481,8,5,6.272530641672675,"Destination, Source",Public,,,Pending
+108.157.117.14,3,416,8,6,9.774436090225564,"Destination, Source",Public,,,Pending
+44.215.116.52,4,416,8,5,2.179379715004191,"Destination, Source",Public,,,Pending
+151.101.193.16,3,416,8,4,17.901234567901234,"Destination, Source",Public,,,Pending
+98.82.156.207,4,364,7,5,9.774436090225564,"Destination, Source",Public,,,Pending
+23.62.189.20,3,364,7,4,13.88888888888889,"Destination, Source",Public,,,Pending
+151.101.2.137,2,312,6,4,6.907137375287798,"Destination, Source",Public,,,Pending
+185.64.190.78,3,312,6,3,12.037037037037036,"Destination, Source",Public,,,Pending
+182.118.46.36,2,268,2,2,1.2980178915979654,"Destination, Source",Public,,,Pending
+13.224.106.77,2,260,5,5,3.269069572506287,"Destination, Source",Public,,,Pending
+34.160.236.64,3,260,5,3,8.024691358024691,"Destination, Source",Public,,,Pending
+44.215.138.240,3,260,5,3,9.774436090225564,"Destination, Source",Public,,,Pending
+151.101.2.214,2,260,5,3,4.325883201153569,"Destination, Source",Public,,,Pending
+52.35.210.229,3,245,4,3,1.2496995914443643,"Destination, Source",Public,,,Pending
+142.250.184.174,2,229,3,2,77.29257641921397,"Destination, Source",Public,,,Pending
+35.82.148.1,2,212,5,5,3.8452295121365054,"Destination, Source",Public,,,Pending
+104.18.5.175,2,208,4,4,2.179379715004191,"Destination, Source",Public,,,Pending
+192.168.4.1,1,204,3,1,100.0,Source,Private,,,Pending
+18.210.87.92,2,156,3,3,3.9907904834996164,"Destination, Source",Public,,,Pending
+3.160.231.82,2,156,3,2,1.2496995914443643,Destination,Public,,,Pending
+18.154.48.35,1,156,3,3,3.749098774333093,Destination,Public,,,Pending
+52.84.66.107,2,156,3,2,1.2496995914443643,Destination,Public,,,Pending
+104.18.32.137,2,156,3,2,1.0896898575020955,Destination,Public,,,Pending
+142.250.200.106,2,156,3,2,1.0896898575020955,Destination,Public,,,Pending
+104.18.87.42,1,156,3,3,5.986185725249425,Destination,Public,,,Pending
+108.157.125.80,2,156,3,3,3.9907904834996164,"Destination, Source",Public,,,Pending
+3.160.231.32,2,156,3,3,2.4993991828887285,"Destination, Source",Public,,,Pending
+18.154.22.61,2,156,3,3,2.4993991828887285,"Destination, Source",Public,,,Pending
+54.200.16.104,1,120,3,3,45.45454545454545,Destination,Public,,,Pending
+52.34.102.178,1,120,3,3,2.883922134102379,Destination,Public,,,Pending
+142.250.200.227,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+108.157.109.97,2,104,2,2,1.0896898575020955,"Destination, Source",Public,,,Pending
+52.84.66.100,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+172.64.155.119,1,104,2,2,3.9907904834996164,Destination,Public,,,Pending
+35.190.43.134,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+52.84.66.49,2,104,2,2,1.0896898575020955,"Destination, Source",Public,,,Pending
+44.215.137.192,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+52.25.25.108,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+18.154.19.83,1,104,2,2,2.179379715004191,Destination,Public,,,Pending
+34.66.73.214,1,80,2,2,1.6764459346186085,Destination,Public,,,Pending
+151.101.129.16,1,80,2,2,1.9226147560682527,Destination,Public,,,Pending
+151.101.130.214,1,80,2,2,1.9226147560682527,Destination,Public,,,Pending
+151.101.1.51,1,80,2,2,1.6764459346186085,Destination,Public,,,Pending
+151.101.130.132,1,80,2,2,1.6764459346186085,Destination,Public,,,Pending
+151.101.131.6,1,80,2,2,1.6764459346186085,Destination,Public,,,Pending
+104.22.51.98,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+108.157.109.36,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+13.224.115.93,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+112.21.127.2,1,52,1,1,100.0,Destination,Public,,,Pending
+104.18.41.33,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+104.17.245.203,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+108.157.109.72,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+104.18.36.155,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+104.17.24.14,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+142.250.185.1,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+108.157.109.25,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+3.223.47.128,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+3.160.231.28,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+18.213.42.53,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+185.146.173.20,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+170.114.52.109,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+170.114.52.114,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+172.64.144.30,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+172.217.17.2,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+172.64.146.152,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+172.64.155.249,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+172.66.43.199,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+18.154.38.184,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+18.154.38.205,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+18.154.38.92,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+3.224.12.189,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+3.254.238.106,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+34.111.181.219,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+44.220.123.88,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+35.82.93.148,1,52,1,1,19.696969696969695,Destination,Public,,,Pending
+35.241.62.124,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+35.214.136.108,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+44.196.119.225,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+34.231.85.209,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+34.218.95.12,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+34.215.10.155,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+34.241.121.40,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+34.236.201.85,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+34.98.64.218,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+35.186.196.148,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+35.190.80.1,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+54.226.207.156,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+34.211.133.194,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+52.2.180.97,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+44.221.6.103,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+52.88.54.58,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+52.55.3.223,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+52.84.151.46,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+52.6.144.25,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+54.243.153.91,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+54.225.51.169,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+54.218.145.76,1,52,1,1,1.2496995914443643,Destination,Public,,,Pending
+54.165.76.204,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+54.80.62.63,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+54.243.94.12,1,52,1,1,1.9953952417498082,Destination,Public,,,Pending
+67.202.20.30,1,52,1,1,1.0896898575020955,Destination,Public,,,Pending
+44.242.67.113,1,40,1,1,15.151515151515152,Destination,Public,,,Pending
